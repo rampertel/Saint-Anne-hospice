@@ -1,0 +1,1 @@
+This is the official website for Saint Anne hospice, designed to provide information about Mass schedules, upcoming events, news, community outreach and home based health support. The site also offers resources for parishioners, including news updates, contact information.
